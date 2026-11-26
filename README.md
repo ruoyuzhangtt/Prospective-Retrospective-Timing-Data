@@ -11,19 +11,18 @@ The study investigates whether prospective and retrospective duration judgements
 ## Repository Structure
 
 - **Experiment 1: Modality Effects on Duration Comparisons**
-  - [Experiment 1 Dataset](Experiment_1/exp1_data.csv)
+  - [Experiment 1 Dataset](./exp_1_data/)
 
 - **Experiment 2: Modality Effect on Duration Estimation**
   - **Experiment 2A: Short Durations**
-    - [Experiment 2A Dataset](Experiment_2A/exp2a_data.csv)
   - **Experiment 2B: Long Durations**
-    - [Experiment 2B Dataset](Experiment_2B/exp2b_data.csv)
+    - [Experiment 2 Dataset](./exp_2_data/)
 
 - **Experiment 3: Click-Train Effect (Online)**
-  - [Experiment 3 Dataset](Experiment_3/exp3_data.csv)
+  - [Experiment 3 Dataset](./exp_3_data/)
 
 - **Experiment 4: Click-Train Effect (In-Person)**
-  - [Experiment 4 Dataset](Experiment_4/exp4_data.csv)
+  - [Experiment 4 Dataset](./exp_4_data/)
 
 ## Experimental Datasets
 
@@ -36,7 +35,7 @@ This experiment investigated the modality effect in prospective and retrospectiv
 - **Stimulus durations:** 500, 550, and 600 ms
 - **Dependent variable:** Duration comparison judgement
 
-**Dataset:** [Experiment 1](Experiment_1/exp1_data.csv)
+**Dataset:** [Experiment 1](./exp_1_data/)
 
 ### Experiment 2A: Modality Effect on Duration Estimation (Short Durations)
 
@@ -47,8 +46,6 @@ This experiment examined the effect of stimulus modality on retrospective durati
 - **Stimulus duration range:** 281–909 ms
 - **Dependent variable:** Verbal duration estimate
 
-**Dataset:** [Experiment 2A](Experiment_2A/exp2a_data.csv)
-
 ### Experiment 2B: Modality Effect on Duration Estimation (Long Durations)
 
 This experiment extended the duration range to investigate modality effects across prospective and retrospective timing conditions.
@@ -58,7 +55,7 @@ This experiment extended the duration range to investigate modality effects acro
 - **Stimulus duration range:** 595–3107 ms
 - **Dependent variable:** Verbal duration estimate
 
-**Dataset:** [Experiment 2B](Experiment_2B/exp2b_data.csv)
+**Dataset:** [Experiment 2](./exp_2_data/)
 
 ### Experiment 3: Click-Train Effect (Online)
 
@@ -69,7 +66,7 @@ This experiment investigated whether click-train stimulation influences perceive
 - **Stimulus duration range:** 595–3107 ms
 - **Dependent variable:** Verbal duration estimate
 
-**Dataset:** [Experiment 3](Experiment_3/exp3_data.csv)
+**Dataset:** [Experiment 3](./exp_3_data/)
 
 ### Experiment 4: Click-Train Effect (In-Person)
 
@@ -81,7 +78,7 @@ Experiment 4 replicated Experiment 3 under controlled in-person testing conditio
 - **Stimulus duration range:** 595–3107 ms
 - **Dependent variable:** Verbal duration estimate (ms)
 
-**Dataset:** [Experiment 4](Experiment_4/exp4_data.csv)
+**Dataset:** [Experiment 4](./exp_4_data/)
 
 ## Data Description
 
